@@ -38,3 +38,11 @@ for region in regions:
     }
 
 df_usa_state_populations_regional.to_csv("dataset/usa-state-populations-regional.csv", index=False)
+
+# REVIEW usa-state-populations-regional.csv
+
+# .info()
+df_usa_state_populations_regional["StateRegion"] = df_usa_state_populations_regional["StateRegion"].astype("string")
+
+# printing
+print(df_usa_state_populations_regional)
